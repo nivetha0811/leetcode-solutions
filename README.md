@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/nivetha0811/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1254-number-of-closed-islands](https://github.com/nivetha0811/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1331-rank-transform-of-an-array](https://github.com/nivetha0811/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/nivetha0811/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1563-stone-game-v](https://github.com/nivetha0811/leetcode-solutions/tree/master/1563-stone-game-v) |
 | [1732-find-the-highest-altitude](https://github.com/nivetha0811/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nivetha0811/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/nivetha0811/leetcode-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/nivetha0811/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/nivetha0811/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nivetha0811/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/nivetha0811/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/nivetha0811/leetcode-solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/nivetha0811/leetcode-solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/nivetha0811/leetcode-solutions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/nivetha0811/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/nivetha0811/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
